@@ -1,5 +1,27 @@
 This page will help to show you how the CSV file is formatted when used to import and update rules in a policy.
 
+## Usage
+
+```
+This command will allow you to import and export an entire security policy. When
+importing, this allows you to create new rules, or modify existing values in rules.
+
+See https://github.com/scottdware/panco/Wiki for more information
+
+Usage:
+  panco policy [flags]
+
+Flags:
+  -a, --action string        Action to perform; import or export
+  -d, --device string        Firewall or Panorama device to connect to
+  -g, --devicegroup string   Device Group name; only needed when ran against Panorama
+  -f, --file string          Name of the CSV file to import/export to
+  -h, --help                 help for policy
+  -l, --location string      Rule location; pre or post when ran against Panorama (default "post")
+  -u, --user string          User to connect to the device as
+  -v, --vsys string          Vsys name when ran against a firewall (default "vsys1")
+```
+
 ## CSV Structure
 
 When importing a CSV to create rules or modify them, the file **_MUST_** have the following fields in this order:
