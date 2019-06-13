@@ -2,6 +2,29 @@ This page will help to show you how to structure your CSV file for importing and
 
 [Example Files](https://github.com/scottdware/panco/wiki/Objects#example-files)
 
+## Usage
+
+```
+This command allows you to import and export address and service objects. You
+can also add objects to groups, as well as remove addreses objects from address groups.
+
+Please run "panco example" for sample CSV file to use as a reference when importing.
+
+See https://github.com/scottdware/panco/Wiki for more information
+
+Usage:
+  panco objects [flags]
+
+Flags:
+  -a, --action string        Action to perform; import or export
+  -d, --device string        Device to connect to
+  -g, --devicegroup string   Device Group name when exporting from Panorama (default "shared")
+  -f, --file string          Name of the CSV file to import/export to
+  -h, --help                 help for objects
+  -u, --user string          User to connect to the device as
+  -v, --vsys string          Vsys name when exporting from a firewall (default "vsys1")
+```
+
 ## CSV Structure
 
 The CSV file for object creation (import) should be organized with the following columns:
