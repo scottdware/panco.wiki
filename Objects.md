@@ -89,3 +89,5 @@ Column | Description
 
 ## Example Files
 
+* [objects.csv](https://github.com/scottdware/panco-examples/blob/master/objects.csv) - Sample file that will create address and service objects.
+* [update.csv](https://github.com/scottdware/panco-examples/blob/master/update.csv) - Sample file that will remove an address object from a group, and add a service object to one.
