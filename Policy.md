@@ -34,3 +34,20 @@ Based on the policy above, none of our rules have any security profiles configur
 As you can see in the file, we only have the `Name`, `Type`, `Action` and profile/group fields defined with the values we want to add. Once `panco` has imported this file, our policy should now reflect the security profiles that we defined:
 
 [Screenshot: Policy with profiles](https://github.com/scottdware/panco-examples/blob/master/pa_policy_profiles.png)
+
+---
+
+Now let's add a couple of rules to our policy, and then add tags to a couple of existing ones. Here is the CSV file we will be using for this task:
+
+[policy_add_rules.csv](https://github.com/scottdware/panco-examples/blob/master/policy_add_rules.csv)
+
+As you can see in this file, we are doing the following:
+
+* Add a rule that will deny traffic to gaming sites, as well as the `Gaming_Apps` application filter we have defined.
+* Add a rule that will deny access to Reddit.
+* Add a rule that will allow access to the `social-networking` URL category.
+* Add the `Internet` tag to two existing rules: `Web_Browsing-APP` and `Web_Browsing-SVC`
+
+Once we import this using `panco`, our policy will now reflect all of the changes we have done:
+
+[Screenshot: Policy with all changes](https://github.com/scottdware/panco-examples/blob/master/pa_policy_final.png)
