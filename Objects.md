@@ -1,4 +1,4 @@
-When using `panco` to import objects (which includes the creation, or modification of them), the actions you wish to take require specific values in certain columns. This document will help to show you how to structure your CSV file for import.
+This page will help to show you how to structure your CSV file for importing and updating address and service objects.
 
 [Example Files](https://github.com/scottdware/panco/wiki/Objects#example-files)
 
