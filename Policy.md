@@ -15,7 +15,7 @@ Here is an example CSV file of a policy that has been exported:
 
 And here is a screenshot of this policy:
 
-![alt-text](https://github.com/scottdware/panco-examples/blob/master/pa_policy.png, "Policy")
+![alt-text](https://raw.githubusercontent.com/scottdware/panco-examples/master/pa_policy.png, "Policy")
 
 ## Importing and Modifying Rules
 
