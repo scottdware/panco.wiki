@@ -1,4 +1,6 @@
-When using `panco` to import objects (which includes the creation, or modification of them), different actions require certain values in the columns.
+When using `panco` to import objects (which includes the creation, or modification of them), the actions you wish to take require specific values in certain columns. This document will help to show you how to structure your CSV file for import.
+
+[Example Files](https://github.com/scottdware/panco/wiki/Objects#example-files)
 
 ## Structuring Your CSV File
 
@@ -85,7 +87,5 @@ Column | Description
 
 ** `Value` must contain a comma-separated list of service objects to add to the group, enclosed in quotes `""`, e.g.: `"tcp_8080, udp_666, tcp_range"`.
 
-### Screenshot of an Example CSV File
+## Example Files
 
-*_The text in red is just for reference_*
-![alt-text](https://raw.githubusercontent.com/scottdware/images/master/test-csv.png "Example CSV File")
