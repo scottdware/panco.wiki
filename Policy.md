@@ -1,5 +1,9 @@
 This page will help to show you how the CSV file is formatted when used to import and update rules in a policy.
 
+* [Usage](https://github.com/scottdware/panco/wiki/Policy#usage)
+* [CSV Structure](https://github.com/scottdware/panco/wiki/Policy#csv-structure)
+* [Examples](https://github.com/scottdware/panco/wiki/Policy#examples)
+
 ## Usage
 
 ```
