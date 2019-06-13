@@ -1,6 +1,8 @@
 This page will help to show you how to structure your CSV file for importing and updating address and service objects.
 
-[Example Files](https://github.com/scottdware/panco/wiki/Objects#example-files)
+* [Usage](https://github.com/scottdware/panco/wiki/Objects#usage)
+* [CSV Structure](https://github.com/scottdware/panco/wiki/Objects#csv-structure)
+* [Example Files](https://github.com/scottdware/panco/wiki/Objects#example-files)
 
 ## Usage
 
