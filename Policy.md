@@ -33,4 +33,4 @@ Based on the policy above, none of our rules have any security profiles configur
 
 As you can see in the file, we only have the `Name`, `Type`, `Action` and profile/group fields defined with the values we want to add. Once `panco` has imported this file, our policy should now reflect the security profiles that we defined:
 
-[Screenshot: Policy with profiles]()
+[Screenshot: Policy with profiles](https://github.com/scottdware/panco-examples/blob/master/pa_policy_profiles.png)
