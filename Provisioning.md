@@ -51,6 +51,10 @@ Behind the scenes, this is what the command will do:
 * Go to the [`sample-mgmt-dhcp`](https://github.com/PaloAltoNetworks/iron-skillet/tree/panos_v8.0/loadable_configs/sample-mgmt-dhcp/panos) folder in the [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) repository (`iron-skillet/loadable_configs/sample-mgmt-dhcp/panos`) and download the `iron_skillet_panos_full.xml` file.
 * The file is then transferred to the device we specified, ready to be loaded into the running-config.
 
+If we take a look at the screenshot, you can see the config file we just downloaded has been saved to the firewall, and is ready to be used:
+
+[Screenshot: IronSkillet loaded config](https://github.com/scottdware/panco-examples/blob/master/provision_loaded_config.png)
+
 If we were to include the `--load` option, then the configuration file will also be loaded into the running-config, ready to be committed.
 
 #### Local File
