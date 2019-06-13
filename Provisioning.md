@@ -66,3 +66,5 @@ Choosing a local or a remote file to provision a device with works very similar 
 Remote files work the same way, except you would specify the URL to where the file is located:
 
 `panco provision --source remote --file https://sdubs.org/path/to/config.xml --device pa-vm --user admin`
+
+Again, you can choose to add the `--load` flag if you wish to have the configuration automatically loaded into the running-config.
