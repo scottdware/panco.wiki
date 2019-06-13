@@ -13,3 +13,11 @@ Here is an example CSV file of a policy that has been exported:
 
 [policy.csv](https://github.com/scottdware/panco-examples/blob/master/policy.csv)
 
+## Importing and Modifying Rules
+
+When you import (create) rules, or want to modify existing values of a rule, you **_DO NOT_** need to have every column that is listed above filled out with a value.  You still **_NEED_** them to be defined/listed, but they can be empty.
+
+Any field that you want to add or modify you need to have a value there, but at the very least, you **_MUST_** have values in the following fields:
+
+`Name`, `Type`, `Action`
+
