@@ -2,7 +2,7 @@ This page will help to show you how to structure your CSV file for importing and
 
 [Example Files](https://github.com/scottdware/panco/wiki/Objects#example-files)
 
-## Structuring Your CSV File
+## CSV Structure
 
 The CSV file for object creation (import) should be organized with the following columns:
 
