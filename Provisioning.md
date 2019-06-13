@@ -3,6 +3,7 @@ Using the `provision` command allows you to use default, best practice configura
 When using [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) configs to provision a device, currently only the pre-built [`loadable_configs`](https://github.com/PaloAltoNetworks/iron-skillet/tree/panos_v8.0/loadable_configs) are an option at this time. Defining custom values will have to be done manually, but are coming in a future release of `panco`.
 
 * [Usage](https://github.com/scottdware/panco/wiki/Provisioning#usage)
+* [Examples](https://github.com/scottdware/panco/wiki/Provisioning#examples)
 
 ## Usage
 
@@ -36,3 +37,20 @@ Flags:
   -s, --source string   Source of config - ironskillet, local or remote
   -u, --user string     User to connect to the device as
 ```
+
+## Examples
+
+#### IronSkillet Configs
+
+In this example, we'll provision our firewall using one of the [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) pre-built configs. Let's choose the `dhcp` option (management interface uses DHCP):
+
+`panco provision --source ironskillet --os panos --config dhcp --device pa-vm --user admin`
+
+Behind the scenes, this is what the command will do:
+
+* Go to the [`sample-mgmt-dhcp`](https://github.com/PaloAltoNetworks/iron-skillet/tree/panos_v8.0/loadable_configs/sample-mgmt-dhcp/panos) folder in the [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) repository (`iron-skillet/loadable_configs/sample-mgmt-dhcp/panos`) and download the `iron_skillet_panos_full.xml` file.
+* The file is then transferred to the device we specified, ready to be loaded into the running-config.
+
+If we were to include the `--load` option, then the configuration file will also be loaded into the running-config, ready to be committed.
+
+#### Local File
