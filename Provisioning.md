@@ -1,4 +1,4 @@
-Provisioning a device
+Using the `provision` command allows you to use default, best practice configuration templates to load into a device. You can also use a local file on your machine, or fetch a remote one using HTTP.
 
 ## Usage
 
