@@ -57,4 +57,12 @@ If we take a look at the screenshot, you can see the config file we just downloa
 
 If we were to include the `--load` option, then the configuration file will also be loaded into the running-config, ready to be committed.
 
-#### Local File
+#### Local and Remote Files
+
+Choosing a local or a remote file to provision a device with works very similar as the above example. For these options, the parameters change as you do not need to specify your OS type, as well as a couple others:
+
+`panco provision --source local --file /path/to/config.xml --device pa-vm --user admin`
+
+Remote files work the same way, except you would specify the URL to where the file is located:
+
+`panco provision --source remote --file https://sdubs.org/path/to/config.xml --device pa-vm --user admin`
