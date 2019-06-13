@@ -15,7 +15,7 @@ Here is an example CSV file of a policy that has been exported:
 
 And here is a screenshot of this policy:
 
-[Policy](https://github.com/scottdware/panco-examples/blob/master/pa_policy.png)
+[Screenshot: Policy](https://github.com/scottdware/panco-examples/blob/master/pa_policy.png)
 
 ## Importing and Modifying Rules
 
@@ -25,3 +25,12 @@ Any field that you want to add or modify you need to have a value there, but at 
 
 `Name`, `Type`, `Action`
 
+## Examples
+
+Based on the policy above, none of our rules have any security profiles configured. Let's say we want to add some (AV, Vulnerability, Wildfire, etc.), along with add a security profile to a couple of rules. Here is a CSV file that we will use to accomplise this:
+
+[policy_add_profiles.csv](https://github.com/scottdware/panco-examples/blob/master/policy_add_profiles.csv)
+
+As you can see in the file, we only have the `Name`, `Type`, `Action` and profile/group fields defined with the values we want to add. Once `panco` has imported this file, our policy should now reflect the security profiles that we defined:
+
+[Screenshot: Policy with profiles]()
