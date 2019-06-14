@@ -97,7 +97,7 @@ Column | Description
 `Tags` | (Optional) Name of a pre-existing tag or tags on the device to apply. Separate multiple using a comma or semicolon.
 `Device Group/Vsys` | Name of the device-group, or **shared** if creating a shared object.
 
-`Value` must contain a single port number (443), range (1023-3000), or comma-separated list of ports, enclosed in quotes, e.g.: `"80, 443, 8080"`.
+`Value` must contain a single port number (443), range (1023-3000), or comma separated list of ports, enclosed in quotes, e.g.: `"80, 443, 8080"`.
 
 ### Creating Service Groups - or Add to Existing
 
@@ -110,7 +110,7 @@ Column | Description
 `Tags` | (Optional) Name of a pre-existing tag or tags on the device to apply. Separate multiple using a comma or semicolon.
 `Device Group/Vsys` | Name of the device-group, or **shared** if creating a shared object.
 
-** `Value` must contain a comma-separated list of service objects to add to the group, enclosed in quotes `""`, e.g.: `"tcp_8080, udp_666, tcp_range"`.
+** `Value` must contain a comma or semicolon separated list of service objects to add to the group, enclosed in quotes `""`, e.g.: `"tcp_8080, udp_666; tcp_range"`.
 
 ## Example Files
 
