@@ -118,3 +118,13 @@ We can import this using `panco` by running the following command:
 Once we import this, our rule base will now look like the following:
 
 [Screenshot: Policy with all changes](https://github.com/scottdware/panco-examples/blob/master/pa_move_final.png)
+
+#### Moving a Single Rule
+
+If you wish to only move one rule at a time, you can do that by using the following options:
+
+`panco policy --action move --rulename <existing rule to move> --ruledest <after|before|top|bottom> --targetrule <rule that references --ruledest> --device pa-vm --user admin`
+
+So say you wish to move an `SSH` rule above a `Ping_Traceroute` rule, your command would look like:
+
+`panco policy --action move --rulename SSH --ruledest before --targetrule Ping_Traceroute --device pa-vm --user admin`
