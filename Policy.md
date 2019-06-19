@@ -60,7 +60,9 @@ When you specify the option to move multiple rules (`--movemultiple` flag in con
 
 `RuleName,RuleDestination,TargetRule,<blank>,<blank>,Device group/Vsys`
 
+Here is an example CSV file which has 3 rules we want to move:
 
+[policy_move_rules.csv](https://github.com/scottdware/panco-examples/blob/master/policy_move_rules.csv)
 
 ## Importing and Modifying Rules
 
@@ -72,6 +74,8 @@ Any field that you want to add or modify you need to have a value there, but at 
 
 ## Examples
 
+### Add Profiles
+
 Based on the policy above, none of our rules have any security profiles configured. Let's say we want to add some (AV, Vulnerability, Wildfire, etc.), along with add a security profile to a couple of rules. Here is a CSV file that we will use to accomplise this:
 
 [policy_add_profiles.csv](https://github.com/scottdware/panco-examples/blob/master/policy_add_profiles.csv)
@@ -81,6 +85,8 @@ As you can see in the file, we only have the `Name`, `Type`, `Action` and profil
 [Screenshot: Policy with profiles](https://github.com/scottdware/panco-examples/blob/master/pa_policy_profiles.png)
 
 ---
+
+### Add Rules
 
 Now let's add a couple of rules to our policy, and then add tags to a couple of existing ones. Here is the CSV file we will be using for this task:
 
@@ -95,4 +101,20 @@ As you can see in this file, we are doing the following:
 
 Once we import this using `panco`, our policy will now reflect all of the changes we have done:
 
-[Screenshot: Policy with all changes](https://github.com/scottdware/panco-examples/blob/master/pa_policy_final.png)
+[Screenshot: Policy with new rules](https://github.com/scottdware/panco-examples/blob/master/pa_policy_final.png)
+
+---
+
+### Move Rules
+
+Based on the two above examples, we can see that the newly added rules aren't really in the location that we want. Let's move `Gaming`, `Deny_Reddit`, and `Allow_Social_Media` before the `Web_Browsing-APP` rule so we know we will match the traffic correctly. Here's the CSV file we will use to accomplish this:
+
+[policy_move_rules.csv](https://github.com/scottdware/panco-examples/blob/master/policy_move_rules.csv)
+
+We can import this using `panco` by running the following command:
+
+`panco policy --action move --file policy_move_rules.csv --movemultiple --device pa-vm --user admin`
+
+Once we import this, our rule base will now look like the following:
+
+[Screenshot: Policy with all changes](https://github.com/scottdware/panco-examples/blob/master/pa_move_final.png)
