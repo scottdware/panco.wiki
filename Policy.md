@@ -7,8 +7,13 @@ This page will help to show you how the CSV file is formatted when used to impor
 ## Usage
 
 ```
-This command will allow you to import and export an entire security policy. When
-importing, this allows you to create new rules, or modify existing values in rules.
+This command will allow you to import and export an entire security policy, along
+with moving rules within the policy. When importing, this allows you to create new rules,
+or modify existing values in rules.
+
+When moving rules, if you are only doing one at a time, you do not need to specify a CSV file
+or the '--movemultiple' flag. However, if you are wanting to move multiple rules around, then
+you will want to use a CSV file, and it must include the '--movemultiple' flag.
 
 See https://github.com/scottdware/panco/Wiki for more information
 
@@ -22,11 +27,17 @@ Flags:
   -f, --file string          Name of the CSV file to import/export to
   -h, --help                 help for policy
   -l, --location string      Rule location; pre or post when ran against Panorama (default "post")
+  -m, --movemultiple         Specifies you wish to move multiple rules; use only with --file (default true)
+  -w, --ruledest string      Where to move the rule - after, before, top, or bottom
+  -n, --rulename string      Name of the rule you wish to move
+  -t, --targetrule string    Name of the rule 'ruledest' is referencing
   -u, --user string          User to connect to the device as
   -v, --vsys string          Vsys name when ran against a firewall (default "vsys1")
 ```
 
 ## CSV Structure
+
+### Importing
 
 When importing a CSV to create rules or modify them, the file **_MUST_** have the following fields in this order:
 
@@ -42,6 +53,14 @@ Here is an example CSV file of a policy that has been exported:
 And here is a screenshot of this policy:
 
 [Screenshot: Policy](https://github.com/scottdware/panco-examples/blob/master/pa_policy.png)
+
+### Moving Rules
+
+When you specify the option to move multiple rules (`--movemultiple` flag in conjunction with `--file`) using a CSV file, here is the format that the CSV file must adhere to:
+
+`RuleName,RuleDestination,TargetRule,<blank>,<blank>,Device group/Vsys`
+
+
 
 ## Importing and Modifying Rules
 
