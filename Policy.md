@@ -21,7 +21,7 @@ Usage:
   panco policy [flags]
 
 Flags:
-  -a, --action string        Action to perform; import or export
+  -a, --action string        Action to perform - import, export, or move
   -d, --device string        Firewall or Panorama device to connect to
   -g, --devicegroup string   Device Group name; only needed when ran against Panorama
   -f, --file string          Name of the CSV file to import/export to
