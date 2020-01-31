@@ -34,6 +34,7 @@ Flags:
   -h, --help            help for provision
   -l, --load            Load the file into the running-config - use with caution
   -o, --os string       Device OS - only used when source is ironskillet; panos or panorama
+  -p, --pass string     Password for the user account specified
   -s, --source string   Source of config - ironskillet, local or remote
   -u, --user string     User to connect to the device as
 ```
