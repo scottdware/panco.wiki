@@ -28,6 +28,7 @@ Flags:
   -h, --help                 help for policy
   -l, --location string      Rule location; pre or post when ran against Panorama (default "post")
   -m, --movemultiple         Specifies you wish to move multiple rules; use only with --file (default true)
+  -p, --pass string          Password for the user account specified
   -w, --ruledest string      Where to move the rule - after, before, top, or bottom
   -n, --rulename string      Name of the rule you wish to move
   -t, --targetrule string    Name of the rule 'ruledest' is referencing
