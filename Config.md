@@ -1,9 +1,9 @@
-Using the `provision` command allows you to use default, best practice configuration templates to load into a device. These templates were created by Palo Alto Networks and are a part of their [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) repository. You can also use a local file on your machine, or fetch a remote one using HTTP.
+Using the `config` command allows you to use default, best practice configuration templates to load into a device. These templates were created by Palo Alto Networks and are a part of their [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) repository. You can also use a local file on your machine, or fetch a remote one using HTTP.
 
 When using [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) configs to provision a device, currently only the pre-built [`loadable_configs`](https://github.com/PaloAltoNetworks/iron-skillet/tree/panos_v8.0/loadable_configs) are an option at this time. Defining custom values will have to be done manually (e.g. can be changed in the GUI once the config is loaded), but are coming in a future release of `panco`.
 
-* [Usage](https://github.com/scottdware/panco/wiki/Provisioning#usage)
-* [Examples](https://github.com/scottdware/panco/wiki/Provisioning#examples)
+* [Usage](https://github.com/scottdware/panco/wiki/Config#usage)
+* [Examples](https://github.com/scottdware/panco/wiki/Config#examples)
 
 ## Usage
 
@@ -12,6 +12,8 @@ This command will allow you to configure your device with best practice template
 been setup by Palo Alto Networks, in their IronSkillet Github repository. You can also choose to load a
 config file locally, or from a remote source using HTTP. Only the pre-built "loadable_configs" are an
 option at this time.
+
+You can also export the configuration from a device when the source is set to "export."
 
 When using IronSkillet as the source (--source ironskillet), you will need to specifcy a couple of options:
 
@@ -25,17 +27,17 @@ but will still need to be manually committed.
 See https://github.com/scottdware/panco/Wiki for more information
 
 Usage:
-  panco provision [flags]
+  panco config [flags]
 
 Flags:
-  -c, --config string   IronSkillet config to use - aws|azure|gcp|dhcp|static (default "static")
   -d, --device string   Device to connect to
-  -f, --file string     Name of the XML config file to use - only used when source is local or remote
-  -h, --help            help for provision
+  -f, --file string     Name of the XML config file - only used when source is local, remote or export
+  -h, --help            help for config
   -l, --load            Load the file into the running-config - use with caution
   -o, --os string       Device OS - only used when source is ironskillet; panos or panorama
   -p, --pass string     Password for the user account specified
-  -s, --source string   Source of config - ironskillet, local or remote
+  -s, --source string   Source of config - ironskillet, local, remote or export
+  -t, --type string     IronSkillet config to use - aws|azure|gcp|dhcp|static (default "static")
   -u, --user string     User to connect to the device as
 ```
 
@@ -43,9 +45,9 @@ Flags:
 
 #### IronSkillet Configs
 
-In this example, we'll provision our firewall using one of the [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) pre-built configs. Let's choose the `dhcp` option (management interface uses DHCP):
+In this example, we'll configure our firewall using one of the [IronSkillet](https://github.com/PaloAltoNetworks/iron-skillet) pre-built configs. Let's choose the `dhcp` option (management interface uses DHCP):
 
-`panco provision --source ironskillet --os panos --config dhcp --device pa-vm --user admin`
+`panco config --source ironskillet --os panos --config dhcp --device pa-vm --user admin`
 
 Behind the scenes, this is what the command will do:
 
@@ -62,10 +64,14 @@ If we were to include the `--load` option, then the configuration file will also
 
 Choosing a local or a remote file to provision a device with works very similar as the above example. For these options, the parameters change as you do not need to specify your OS type, as well as a couple others:
 
-`panco provision --source local --file /path/to/config.xml --device pa-vm --user admin`
+`panco config --source local --file /path/to/config.xml --device pa-vm --user admin`
 
 Remote files work the same way, except you would specify the URL to where the file is located:
 
-`panco provision --source remote --file https://sdubs.org/path/to/config.xml --device pa-vm --user admin`
+`panco config --source remote --file https://sdubs.org/path/to/config.xml --device pa-vm --user admin`
 
 Again, you can choose to add the `--load` flag if you wish to have the configuration automatically loaded into the running-config.
+
+#### Export Device Configuration
+
+`panco config --source export --file firewall-config.xml --device pa-vm --user admin`
