@@ -4,4 +4,4 @@ Documentation and examples on how to use each of the commands can be found here.
 
 * panco [`objects`](https://github.com/scottdware/panco/wiki/Objects)
 * panco [`policy`](https://github.com/scottdware/panco/wiki/Policy)
-* panco [`provision`](https://github.com/scottdware/panco/wiki/Provisioning)
+* panco [`config`](https://github.com/scottdware/panco/wiki/Config)
