@@ -21,16 +21,17 @@ Usage:
   panco policy [flags]
 
 Flags:
-  -a, --action string        Action to perform - import, export, or move
+  -a, --action string        Action to perform - import, export, or move (only for security policy)
   -d, --device string        Firewall or Panorama device to connect to
   -g, --devicegroup string   Device Group name; only needed when ran against Panorama
   -f, --file string          Name of the CSV file to import/export to
   -h, --help                 help for policy
   -l, --location string      Rule location; pre or post when ran against Panorama (default "post")
-  -m, --movemultiple         Specifies you wish to move multiple rules; use only with --file (default true)
+  -m, --movemultiple         Specifies you wish to move multiple security rules; use only with --file (default true)
+  -x, --nat                  Run the given action on the NAT policy
   -p, --pass string          Password for the user account specified
   -w, --ruledest string      Where to move the rule - after, before, top, or bottom
-  -n, --rulename string      Name of the rule you wish to move
+  -n, --rulename string      Name of the security rule you wish to move
   -t, --targetrule string    Name of the rule 'ruledest' is referencing
   -u, --user string          User to connect to the device as
   -v, --vsys string          Vsys name when ran against a firewall (default "vsys1")
@@ -38,12 +39,12 @@ Flags:
 
 ## CSV Structure
 
-### Importing
+### Importing a Security Policy
 
-When importing a CSV to create rules or modify them, the file **_MUST_** have the following fields in this order:
+When importing a CSV to create security rules or modify them, the file **_MUST_** have the following fields in this order:
 
 
-`Name,Type,Description,Tags,SourceZones,SourceAddresses,NegateSource,SourceUsers,HipProfiles,DestinationZones,DestinationAddresses,NegateDestination,Applications,Services,Categories,Action,LogSetting,LogStart,LogEnd,Disabled,Schedule,IcmpUnreachable,DisableServerResponseInspection,Group,Targets,NegateTarget,Virus,Spyware,Vulnerability,UrlFiltering,FileBlocking,WildFireAnalysis,DataFiltering`
+`Name,Type,Description,Tags,SourceZones,SourceAddresses,NegateSource,SourceUsers,HipProfiles,DestinationZones,DestinationAddresses,NegateDestination,Applications,Services,Categories,Action,LogSetting,LogStart,LogEnd,Disabled,Schedule,IcmpUnreachable,DisableServerResponseInspection,Group,Virus,Spyware,Vulnerability,UrlFiltering,FileBlocking,WildFireAnalysis,DataFiltering`
 
 The easiest way to make the modifications all while adhering to this order, is to export the policy first (using the `--action export`), and then modifying that file.
 
@@ -71,7 +72,8 @@ When you import (create) rules, or want to modify existing values of a rule, you
 
 Any field that you want to add or modify you need to have a value there, but at the very least, you **_MUST_** have values in the following fields:
 
-`Name`, `Type`, `Action`
+* Security Policy: `Name`, `Type`, `Action`
+* NAT Policy: `Name`, `Type`, `ToInterface`
 
 ## Examples
 
