@@ -43,18 +43,33 @@ Flags:
 
 When importing a CSV to create security rules or modify them, the file **_MUST_** have the following fields in this order:
 
-
 `Name,Type,Description,Tags,SourceZones,SourceAddresses,NegateSource,SourceUsers,HipProfiles,DestinationZones,DestinationAddresses,NegateDestination,Applications,Services,Categories,Action,LogSetting,LogStart,LogEnd,Disabled,Schedule,IcmpUnreachable,DisableServerResponseInspection,Group,Virus,Spyware,Vulnerability,UrlFiltering,FileBlocking,WildFireAnalysis,DataFiltering`
 
-The easiest way to make the modifications all while adhering to this order, is to export the policy first (using the `--action export`), and then modifying that file.
+The easiest way to make the modifications all while adhering to this order, is to export the security policy first (using the `--action export`), and then modifying that file.
 
-Here is an example CSV file of a policy that has been exported:
+Here is an example CSV file of a security policy that has been exported:
 
-[policy.csv](https://github.com/scottdware/panco-examples/blob/master/policy.csv)
+[PA-VM_Policy.csv](https://github.com/scottdware/panco-examples/blob/master/PA-VM_Policy.csv)
 
 And here is a screenshot of this policy:
 
-[Screenshot: Policy](https://github.com/scottdware/panco-examples/blob/master/pa_policy.png)
+[Screenshot: Security Policy](https://github.com/scottdware/panco-examples/blob/master/sec-policy.png)
+
+### Importing a NAT Policy
+
+Similar to importing a security policy, when using a CSV file to create or modify NAT rules, the CSV file **_MUST_** have the following columns in this order:
+
+`Name,Description,Type,SourceZones,DestinationZone,ToInterface,Service,SourceAddresses,DestinationAddresses,SatType,SatAddressType,SatTranslatedAddresses,SatInterface,SatIpAddress,SatFallbackType,SatFallbackTranslatedAddresses,SatFallbackInterface,SatFallbackIpType,SatFallbackIpAddress,SatStaticTranslatedAddress,SatStaticBiDirectional,DatType,DatAddress,DatPort,DatDynamicDistribution,Disabled,Tags`
+
+The easiest way to make the modifications all while adhering to this order, is to export the NAT policy first (using the `--action export --xlate` flags), and then modifying that file.
+
+Here is an example CSV file of a security policy that has been exported:
+
+[PA-VM_NAT.csv](https://github.com/scottdware/panco-examples/blob/master/PA-VM_NAT.csv)
+
+And here is a screenshot of this policy:
+
+[Screenshot: NAT Policy](https://github.com/scottdware/panco-examples/blob/master/nat-policy.png)
 
 ### Moving Rules
 
