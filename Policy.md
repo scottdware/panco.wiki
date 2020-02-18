@@ -77,9 +77,9 @@ When you specify the option to move multiple rules (`--movemultiple` flag in con
 
 `RuleName,RuleDestination,TargetRule,<blank>,<blank>,Device group/Vsys`
 
-Here is an example CSV file which has 3 rules we want to move:
+Here is an example CSV file which has 2 rules we want to move:
 
-[policy_move_rules.csv](https://github.com/scottdware/panco-examples/blob/master/policy_move_rules.csv)
+[PA-VM_MoveRules.csv](https://github.com/scottdware/panco-examples/blob/master/PA-VM_MoveRules.csv)
 
 ## Importing and Modifying Rules
 
