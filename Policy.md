@@ -88,9 +88,11 @@ When you import (create) rules, or want to modify existing values of a rule, you
 Any field that you want to add or modify you need to have a value there, but at the very least, you **_MUST_** have values in the following fields:
 
 **Security Policy:**
+
 `Name`, `Type`, `Action`
 
 **NAT Policy:**
+
 `Name`, `Type`, `ToInterface`
 
 ## Examples
@@ -121,7 +123,7 @@ As you can see in this file, we are doing the following:
 
 Once we import this using `panco`, our policy will now reflect all of the changes we have done:
 
-[Screenshot: Policy with new rules](https://github.com/scottdware/panco-examples/blob/master/pa_policy_final.png)
+[Screenshot: Policy with new rules](https://github.com/scottdware/panco-examples/blob/master/sec-policy-newrules.png)
 
 ---
 
