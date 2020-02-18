@@ -113,6 +113,17 @@ Column | Description
 
 ** `Value` must contain a comma or semicolon separated list of service objects to add to the group, enclosed in quotes `""`, e.g.: `"tcp_8080, udp_666; tcp_range"`.
 
+### Renaming Objects
+
+Column | Description
+:--- | :---
+`Name` | Name of the object you wish to rename.
+`Type` | One of: `rename-address`, `rename-addressgroup`, `rename-service`, `rename-servicegroup`
+`Value` | New name of the object you wish to rename to.
+`Description` | Not used for rename - leave blank.
+`Tags` | Not used for rename - leave blank.
+`Device Group/Vsys` | Name of the device-group/vsys, or **shared** if renaming a shared object.
+
 ## Example Files
 
 * [objects.csv](https://github.com/scottdware/panco-examples/blob/master/objects.csv) - Sample file that will create address and service objects.
