@@ -87,8 +87,11 @@ When you import (create) rules, or want to modify existing values of a rule, you
 
 Any field that you want to add or modify you need to have a value there, but at the very least, you **_MUST_** have values in the following fields:
 
-* Security Policy: `Name`, `Type`, `Action`
-* NAT Policy:      `Name`, `Type`, `ToInterface`
+**Security Policy:**
+`Name`, `Type`, `Action`
+
+**NAT Policy:**
+`Name`, `Type`, `ToInterface`
 
 ## Examples
 
@@ -124,17 +127,17 @@ Once we import this using `panco`, our policy will now reflect all of the change
 
 ### Move Rules
 
-Based on the two above examples, we can see that the newly added rules aren't really in the location that we want. Let's move `Gaming`, `Deny_Reddit`, and `Allow_Social_Media` before the `Web_Browsing-APP` rule so we know we will match the traffic correctly. Here's the CSV file we will use to accomplish this:
+Based on the above example, we can see that the newly added rules aren't really in the location that we want. Let's move `Block_Gaming`, `Block_Reddit` before the `Browsing_Desktop_Clients-Auth` rule so we know we will match the traffic correctly. Here's the CSV file we will use to accomplish this:
 
-[policy_move_rules.csv](https://github.com/scottdware/panco-examples/blob/master/policy_move_rules.csv)
+[PA-VM_MoveRules.csv](https://github.com/scottdware/panco-examples/blob/master/PA-VM_MoveRules.csv)
 
 We can import this using `panco` by running the following command:
 
-`panco policy --action move --file policy_move_rules.csv --movemultiple --device pa-vm --user admin`
+`panco policy --action move --file PA-VM_MoveRules.csv --movemultiple --device pa-vm --user admin`
 
 Once we import this, our rule base will now look like the following:
 
-[Screenshot: Policy with all changes](https://github.com/scottdware/panco-examples/blob/master/pa_move_final.png)
+[Screenshot: Policy with all changes](https://github.com/scottdware/panco-examples/blob/master/sec-policy-postmove.png)
 
 #### Moving a Single Rule
 
