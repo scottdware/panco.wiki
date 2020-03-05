@@ -125,50 +125,8 @@ Column | Description
 `Device Group/Vsys` | Name of the device-group, or **shared** if creating a shared object.
 
 ** `Value` is the color that you want the tag to represent. Below are the following colors available for use:
-```
-None
-Red
-Green
-Blue
-Yellow
-Copper
-Orange
-Purple
-Gray
-Light Green
-Cyan
-Light Gray
-Blue Gray
-Lime
-Black
-Gold
-Brown
-Olive
-Maroon
-Red-Orange
-Yellow-Orange
-Forest Green
-Turquoise Blue
-Azure Blue
-Cerulean Blue
-Midnight Blue
-Medium Blue
-Cobalt Blue
-Blue Violet
-Medium Violet
-Medium Rose
-Lavender
-Orchid
-Thistle
-Peach
-Salmon
-Magenta
-Red Violet
-Mahogany
-Burnt Sienna
-Chestnut
-```
 
+`None`, `Red`, `Green`, `Blue`, `Yellow`, `Copper`, `Orange`, `Purple`, `Gray`, `Light Green`, `Cyan`, `Light Gray`, `Blue Gray`, `Lime`, `Black`, `Gold`, `Brown`, `Olive`, `Maroon`, `Red-Orange`, `Yellow-Orange`, `Forest Green`, `Turquoise Blue`, `Azure Blue`, `Cerulean Blue`, `Midnight Blue`, `Medium Blue`, `Cobalt Blue`, `Blue Violet`, `Medium Violet`, `Medium Rose`, `Lavender`, `Orchid`, `Thistle`, `Peach`, `Salmon`, `Magenta`, `Red Violet`, `Mahogany`, `Burnt Sienna`, `Chestnut`
 
 ### Renaming Objects
 
