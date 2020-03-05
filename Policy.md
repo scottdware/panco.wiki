@@ -95,6 +95,14 @@ Any field that you want to add or modify you need to have a value there, but at 
 
 `Name`, `Type`, `ToInterface`
 
+## Group Rules By Tag
+
+You can group multiple rules by tags, which allow you to "View the Rulebase as Groups" as shown in Panorama and on the firewall Policy tab. To do so, you need to structure your CSV file with the following two columns:
+
+`Rule name,Tag`
+
+If you want to do this on an existing rulebase, probably the easiest way is to first export the policy that you want, then, just remove all of the other columns outside of the `Name` column and then add in what Tags you want applied to each rule to group them by.
+
 ## Examples
 
 ### Add Profiles
